@@ -6,7 +6,7 @@
 import scrapy
 
 class DangdangSpiderItem(scrapy.Item):
-    # 定义需要爬取的字段
-    name = scrapy.Field()   # 书名
-    author = scrapy.Field() # 作者
-    price = scrapy.Field()  # 价格
+    name = scrapy.Field()     # 书名
+    author = scrapy.Field()   # 作者
+    price = scrapy.Field()    # 价格 (虽然这次不用，但留着防报错)
+    comments = scrapy.Field() # 【新增】评论数
